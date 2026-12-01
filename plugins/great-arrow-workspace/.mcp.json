@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "great-arrow": {
+      "type": "http",
+      "url": "https://www.greatarrow.ai/api/mcp"
+    }
+  }
+}

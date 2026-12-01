@@ -1,0 +1,13 @@
+{
+  "name": "great-arrow-workspace",
+  "description": "Reliable workspace memory, source-grounded answers, durable decisions, and actionable follow-through through GreatArrow.ai.",
+  "version": "0.2.0",
+  "author": {
+    "name": "GreatArrow.ai",
+    "email": "support@greatarrow.ai",
+    "url": "https://www.greatarrow.ai"
+  },
+  "homepage": "https://www.greatarrow.ai",
+  "repository": "https://github.com/GreatArrow-ai/great-arrow-claude-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "great-arrow",
+  "description": "Official GreatArrow.ai skills for reliable workspace memory and follow-through.",
+  "owner": {
+    "name": "GreatArrow.ai",
+    "email": "support@greatarrow.ai"
+  },
+  "plugins": [
+    {
+      "name": "great-arrow-workspace",
+      "source": "./plugins/great-arrow-workspace",
+      "description": "Teaches Claude to search, cite, remember, and track work through the Great Arrow connector.",
+      "version": "0.2.0",
+      "author": {
+        "name": "GreatArrow.ai"
+      },
+      "homepage": "https://www.greatarrow.ai"
+    }
+  ]
+}
